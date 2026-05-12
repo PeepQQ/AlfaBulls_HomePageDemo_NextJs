@@ -8,6 +8,9 @@ const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 const demoRoot = path.dirname(fileURLToPath(import.meta.url));
 
 const nextConfig: NextConfig = {
+  output: 'export',
+  basePath: '/AlfaBulls_HomePageLayout_Next',
+  assetPrefix: '/AlfaBulls_HomePageLayout_Next',
   turbopack: {
     root: demoRoot,
   },
