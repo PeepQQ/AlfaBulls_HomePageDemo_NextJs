@@ -1,0 +1,1 @@
+export { ScrollArrowIcon } from './scrollArrow';

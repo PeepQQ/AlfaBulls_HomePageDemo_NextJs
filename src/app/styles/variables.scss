@@ -1,0 +1,87 @@
+:root {
+  /* Fonts */
+  --font-title: 'Buyan', sans-serif;
+  --font-primary: 'Montserrat', sans-serif;
+
+  /* Colors */
+  --color-background: #181818;
+  --color-foreground: #ffffff;
+  --color-border: #999999;
+  --color-white: #fff;
+  --color-text-dim: #b5b4b4;
+  --color-text-dim2: #a4a4a4;
+  --color-border-icon: #4f4f4f;
+  --color-lang-select: #eaeaea;
+  --color-peach: #ffd9ad;
+  --color-gold: #ffcc8f;
+  --color-alert: #ff2c2c;
+  --color-text-black: #000;
+  --box-shadow-secondary-btn-color: #696969;
+  --box-shadow-primary-btn-color: #d8a86e;
+  --color-blue: #00a6ff;
+  --bg-courses-layout: #484848;
+  --bg-input-courses: #707070;
+  --corurses-input-text: #b4b4b4;
+
+  --color-green: #00ff62;
+  --color-orange: #ffb13d;
+  --color-cyan: #00ffe5;
+
+  --color-button-gradient:
+    radial-gradient(55.13% 55.13% at 50% 2.23%, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%),
+    linear-gradient(264deg, #ffe9c8 -4.53%, #ffd9ad 18.44%, #ffddb5 51.46%, #ffddb5 76.6%, #ffcc8f 111.92%);
+  --color-button-text: #584d3e;
+  --box-shadow-button: 0px 6px 0px 0px #d8a86e;
+  --box-shadow-button-hover: 0px 0px 0px 0px #d8a86e;
+  --box-shadow-side-menu: -3px 5px 24px #000000bf;
+  --box-shadow-alert: 0 0 8px 2px rgba(255, 0, 0, 0.35);
+  --transition-button: transform 0.1s ease-in, box-shadow 0.25s ease-in;
+
+  /* Spacing */
+  --container-max-width: 1210px;
+  --container-padding: 50px;
+
+  /* Layout */
+  --border-radius: 10px;
+
+  /* Typography */
+  /* in layout.tsx */
+
+  /*
+  --font-montserrat
+  --font-buyan
+  */
+}
+
+/* Tablet (≤900px) */
+@media (max-width: 1000px) {
+  :root {
+    --container-padding: 29px;
+  }
+}
+
+/* Mobile (≤600px) */
+@media (max-width: 600px) {
+  :root {
+    --container-padding: 13px;
+    --box-shadow-button: 0px 5px 0px 0px #d8a86e;
+  }
+}
+
+/* mixins */
+
+@mixin linkStyle {
+  color: var(--color-peach);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%;
+}
+
+@mixin HeadTextGradient {
+  background: radial-gradient(70.37% 268.86% at 46.81%, #fff 0%, #fff0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: #0000;
+}

@@ -1,0 +1,43 @@
+.price {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.oldPrice {
+  color: #7e7e7e;
+  font-weight: 600;
+  text-decoration: line-through;
+}
+
+.discountPrice {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.isFull {
+  overflow: visible !important;
+  white-space: normal !important;
+  z-index: 100;
+  background: #2a2a2a;
+  padding: 2px 8px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  right: 0;
+  width: max-content;
+  color: var(--color-white);
+}
+
+.price::after {
+  content: '';
+  display: none;
+}
+
+.price:hover::after {
+  display: none;
+}

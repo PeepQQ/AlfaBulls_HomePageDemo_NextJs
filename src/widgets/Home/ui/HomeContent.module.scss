@@ -1,0 +1,27 @@
+.homeContent {
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 1100px) {
+    overflow-x: hidden;
+  }
+}
+
+.homeWrapper {
+  @media (max-width: 1650px) {
+    overflow-x: hidden;
+  }
+}
+
+
+.hitsWrapper, .newsWrapper {
+  margin-top: 66px;
+
+  @media (max-width: 800px) {
+    margin-top: 46px;
+  }
+
+  @media (max-width: 570px) {
+    margin-top: 36px;
+  }
+}

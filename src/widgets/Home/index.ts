@@ -1,0 +1,10 @@
+export { HeadBanner } from './HeadBanner';
+export { BgSmokes } from './BgSmokes';
+export { CatalogCategories } from './CatalogCategories';
+export { HomeContent } from './ui/HomeContent';
+export { About } from './About';
+export { DogTraning } from './DogTraning';
+export { AboutMe } from './AboutMe';
+export { Channel } from './Channel';
+export { Social } from './Social';
+export { Products } from './Products';

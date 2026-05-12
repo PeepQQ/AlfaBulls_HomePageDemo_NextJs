@@ -1,0 +1,264 @@
+.social {
+  margin-top: 66px;
+  padding-bottom: 71px;
+  position: relative;
+
+  @media (max-width: 730px) {
+    margin-top: 43px;
+    padding-bottom: 50px;
+  }
+}
+
+.socialTitle {
+  font-family: var(--font-buyan);
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%; /* 89.6px */
+  background: radial-gradient(2418.46% 304% at 46.09% 49.4%, #fff 0%, rgba(255, 255, 255, 0) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 24px;
+
+  @media (max-width: 730px) {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}
+
+.socialContent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+  }
+
+  @media (max-width: 730px) {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+    row-gap: 30px;
+  }
+}
+
+.socialItem {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @media (max-width: 1200px) {
+    &:last-child {
+      display: none;
+    }
+
+    gap: 18px;
+  }
+
+  @media (max-width: 730px) {
+    &:last-child {
+      display: flex;
+    }
+
+    gap: 15px;
+  }
+}
+
+.socialItemPreviewWrapper {
+  height: 354px;
+  position: relative;
+
+  @media (max-width: 730px) {
+    height: 236px;
+  }
+}
+
+.socialItemPreview {
+  object-fit: cover;
+  border-radius: 24px;
+  object-position: top;
+
+  @media (max-width: 900px) {
+    border-radius: 20px;
+  }
+
+  @media (max-width: 730px) {
+    border-radius: 16px;
+  }
+}
+
+.socialLink {
+  color: #fff;
+  font-family: var(--font-montserrat);
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%; /* 28.16px */
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  border-radius: 15px;
+
+  @media (max-width: 900px) {
+    font-size: 16px;
+    gap: 16px;
+  }
+
+  @media (max-width: 730px) {
+    font-size: 14px;
+    gap: 8px;
+  }
+}
+
+.linkVk {
+  padding: 11px 0px 10px 17px;
+  background: #338ffe;
+  box-shadow: 0 0 18.2px #338ffe;
+
+  .socialLinkIcon {
+    width: 54px;
+    height: 51px;
+  }
+
+  @media (max-width: 900px) {
+    padding: 10px 17px;
+
+    .socialLinkIcon {
+      width: 44px;
+      height: 42px;
+    }
+  }
+
+  @media (max-width: 730px) {
+    padding: 10px 0px 9px 8px;
+
+    .socialLinkIcon {
+      width: 37px;
+      height: 36px;
+    }
+  }
+}
+
+.linkDzen {
+  padding: 9px 0px 10px 15px;
+  box-shadow: 0 0 18.2px #646464;
+  background: linear-gradient(90deg, #4c4c4c 0%, #808181 50%, #575757 100%);
+
+  .socialLinkIcon {
+    width: 54px;
+    height: 52px;
+    object-position: 0px 3px;
+  }
+
+  @media (max-width: 900px) {
+    padding: 11px 15px;
+
+    .socialLinkIcon {
+      width: 43px;
+      height: 42px;
+    }
+  }
+
+  @media (max-width: 730px) {
+    padding: 8px 0px 9px 10px;
+    gap: 4px;
+
+    .socialLinkIcon {
+      width: 40px;
+      height: 39px;
+      object-position: -4px 3px;
+    }
+  }
+}
+
+.linkInstagram {
+  padding: 13px 0px 11px 19px;
+  box-shadow: 0 0 18.2px #ff6ecb;
+  background: linear-gradient(90deg, #ff46bc 0%, #ff75cd 50%, #ff8560 100%);
+
+  .socialLinkIcon {
+    width: 48px;
+    height: 47px;
+  }
+
+  @media (max-width: 900px) {
+    padding: 13px 0px 12px 19px;
+
+    .socialLinkIcon {
+      width: 42px;
+      height: 40px;
+    }
+  }
+
+  @media (max-width: 730px) {
+    padding: 10px 0px 9px 10px;
+
+    .socialLinkIcon {
+      width: 34px;
+      height: 33px;
+    }
+  }
+}
+
+.linkTiktok {
+  padding: 12px 0px 9px 18px;
+  box-shadow: 0 0 18.2px #93969a;
+  background: linear-gradient(90deg, #696b6e 0%, #9a9da1 50%, #6d6f72 100%);
+
+  .socialLinkIcon {
+    width: 51px;
+    height: 51px;
+  }
+
+  @media (max-width: 730px) {
+    padding: 8px 0px 9px 11px;
+
+    .socialLinkIcon {
+      width: 35px;
+      height: 35px;
+    }
+  }
+}
+
+.bgIcon {
+  position: absolute;
+  z-index: -1;
+}
+
+.bgIcon1 {
+  width: 221px;
+  height: 216px;
+  top: 184px;
+  left: -154px;
+  filter: blur(14px) brightness(0.8);
+  transform: rotate(-23.069deg);
+
+  @media (max-width: 1100px) {
+    top: 114px;
+    left: -105px;
+  }
+
+  @media (max-width: 730px) {
+    width: 134px;
+    height: 131px;
+    top: 106px;
+    left: -68px;
+    filter: blur(7px) brightness(0.8);
+  }
+}
+
+.bgIcon2 {
+  width: 159px;
+  height: 158px;
+  right: -94px;
+  top: 50px;
+  filter: blur(9px);
+  transform: rotate(-23.069deg);
+
+  @media (max-width: 730px) {
+    display: none;
+  }
+}

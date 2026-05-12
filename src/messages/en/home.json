@@ -1,0 +1,110 @@
+{
+  "title": "To return to the homepage, click the button",
+  "button": "go to homepage",
+
+  "headBanner": {
+    "title1": "Premium quality products",
+    "title2": "for dogs and cats",
+    "description": "The AlfaBulls American Bully kennel is all about power, character, and true exclusivity.",
+    "catalogLink": "Catalog",
+    "puppiesLink": "Puppies",
+    "linkTg": "Our private Telegram channel",
+    "pic1Alt": "Person with a dog",
+    "pic2Alt": "Telegram icon",
+    "pic3Alt": "Paw icon"
+  },
+
+  "catalogCategories": {
+    "item1Label": "Natural food",
+    "item2Label": "Beds and mattresses",
+    "item3Label": "Carriers and bags",
+    "item4Label": "Collars and leashes",
+    "item5Label": "Grooming products",
+    "item6Label": "Puppies from AlfaBulls",
+    "linkLabel": "View",
+    "picAlt": "Dog"
+  },
+
+  "about": {
+    "title": "ALFABULLS",
+    "description1": "AlfaBulls is a unique kennel where you can purchase exclusive American Bully dogs, premium quality food, and accessories for dogs.",
+    "description2": "All puppies have an exclusive appearance (extreme muscle mass, unique colors), are completely healthy, and come with all veterinary examination certificates.",
+    "description3": "AlfaBulls food is certified and suitable for every dog without exception. Our accessories are made from high-quality materials with no comparable alternatives.",
+
+    "tagItem1Title": "Delivery",
+    "tagItem2Title": "8 years",
+    "tagItem3Title": "Premium",
+    "tagItem4Title": "150+ puppies",
+    "tagItem1Text": "We deliver products anywhere in Russia",
+    "tagItem2Text": "We have been on the market for 8 years",
+    "tagItem3Text": "We produce only premium quality products",
+    "tagItem4Text": "We have raised and placed into families",
+
+    "aboutStoreLinkButton": "about the store",
+    "aboutNurseryLinkButton": "about the kennel",
+
+    "picAlt": "Large dog"
+  },
+
+  "dogTraning": {
+    "title": "Dog training",
+    "tag1Title": "400 lessons",
+    "tag2Title": "Feedback",
+    "tag3Title": "Daily gifts",
+    "tag1Text": "The channel contains 400 lessons where I show how to train or retrain a dog from scratch",
+    "tag2Text": "Every Friday I answer all the questions you ask during the week",
+    "tag3Text": "Every day we raffle gifts among all participants",
+    "subscribe": "Subscribe",
+    "subscriptionText": "subscription only 399 RUB",
+    "picAlt": "Two phones and a Telegram icon"
+  },
+
+  "aboutMe": {
+    "title": "About me",
+    "catalog": "Catalog",
+    "puppies": "Puppies",
+    "tagItem1Title": "8 years of experience",
+    "tagItem2Title": "2000+ trained dogs",
+    "tagItem3Title": "Author’s methodology",
+    "tagItem4Title": "Perfect reputation",
+    "tagItem5Title": "Own production",
+    "tagItem6Title": "Premium approach",
+    "tagItem1Text": "8 years of invaluable experience in cynology, nutrition, breeding, and pet care",
+    "tagItem2Text": "More than 2000 members training their dogs together with me in the private Telegram channel",
+    "tagItem3Text": "My own unique dog training method that delivers results from the very first lesson",
+    "tagItem4Text": "1000+ reviews on Google, Yandex, and 2GIS confirm this",
+    "tagItem5Text": "We created premium quality products so our clients can use only the best",
+    "tagItem6Text": "In my work, I never cut corners and always choose the best for my clients",
+
+    "pic1Alt": "Logo",
+    "pic2Alt": "Person with a dog"
+  },
+
+  "channel": {
+    "title1": "Our",
+    "title2": "Channel",
+    "subscribeTitle": "Subscribe",
+    "subscribeText": "Here you’ll find everything about our kennel, dog training,",
+    "subscribeText2": "and just fun videos with our dogs",
+    "subscribeLink": "Subscribe",
+    "ariaLabelVideoLink": "Open video on YouTube",
+    "pic1Alt": "Channel preview",
+    "pic2Alt": "Video preview",
+    "pic3Alt": "YouTube icon"
+  },
+
+  "social": {
+    "title": "we are on other social networks",
+    "subscribe": "Subscribe",
+    "pic1Alt": "Social media page preview",
+    "pic2Alt": "Social media icon"
+  },
+
+  "products": {
+    "newsTitle": "New Arrivals",
+    "hitsTitle": "Top Products",
+    "slidePrev": "Previous Product",
+    "slideNext": "Next Product",
+    "addToBasket": "Add to Cart"
+  }
+}

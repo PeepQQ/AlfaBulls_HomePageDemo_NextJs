@@ -1,0 +1,46 @@
+.variant {
+  border: 1px solid #807a74;
+  color: #807a74;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  font-family: var(--font-title);
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+  line-height: 128%;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  touch-action: manipulation;
+
+  &__active {
+    color: var(--color-white);
+    border-color: var(--color-white);
+  }
+}
+
+.defaultSize {
+  min-width: 34px;
+  height: 34px;
+  font-size: 16px;
+  border-radius: 10px;
+
+  @media screen and (max-width: 845px) {
+    min-width: 28px;
+    height: 28px;
+    font-size: 15px;
+  }
+
+  @media screen and (max-width: 515px) {
+    min-width: 25px;
+    height: 25px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+}

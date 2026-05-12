@@ -1,0 +1,231 @@
+.dogTraning {
+  display: flex;
+  margin-top: 20px;
+  position: relative;
+
+  @media (max-width: 900px) {
+    margin-top: 53px;
+  }
+
+  @media (max-width: 700px) {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+  }
+}
+
+.dogTraningPicture {
+  width: 530px;
+  height: 800px;
+  position: relative;
+
+  @media (max-width: 1100px) {
+    width: 372px;
+    height: 560px;
+    align-self: center;
+  }
+
+  @media (max-width: 900px) {
+    position: absolute;
+    right: -45px;
+    top: 70px;
+    z-index: -1;
+  }
+
+  @media (max-width: 700px) {
+    position: relative;
+    margin-top: -38px;
+    right: 0;
+    bottom: 0;
+    top: 0;
+  }
+}
+
+.dogTraningContent {
+  display: flex;
+  flex-direction: column;
+  max-width: 517px;
+  gap: 22px;
+  padding-top: 72px;
+
+  @media (max-width: 900px) {
+    max-width: 443px;
+    gap: 10px;
+  }
+
+  @media (max-width: 700px) {
+    max-width: 100%;
+    margin-top: 17px;
+    padding-top: 0;
+  }
+}
+
+.dogTraningTags {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  @media (max-width: 900px) {
+    gap: 18px;
+    max-width: 394px;
+  }
+
+  @media (max-width: 700px) {
+    max-width: 100%;
+    gap: 12px;
+  }
+}
+
+.dogTraningTitle,
+.dogTraningTitleMobile {
+  font-family: var(--font-buyan);
+  font-size: 70px;
+  text-align: center;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%; /* 89.6px */
+  background: radial-gradient(65.73% 175.88% at 46.09% 49.4%, #fff 0%, rgba(255, 255, 255, 0) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  @media (max-width: 900px) {
+    font-size: 60px;
+    background: radial-gradient(98.57% 476.98% at 46.09% 49.4%, #fff 0%, rgba(255, 255, 255, 0) 100%);
+    background-clip: text;
+  }
+
+  @media (max-width: 700px) {
+    display: none;
+  }
+}
+
+.dogTraningTitleMobile {
+  display: none;
+  background: radial-gradient(411.44% 554.34% at 46.09% 49.4%, #fff 0%, rgba(255, 255, 255, 0) 100%);
+  background-clip: text;
+  text-align: center;
+  font-size: 50px;
+
+  @media (max-width: 700px) {
+    display: inline;
+  }
+}
+
+.tagItem {
+  padding: 15px 29px;
+  border-radius: 24px;
+  background: linear-gradient(263deg, #929292 -10.29%, #f0ecec 23.02%, #fffefe 47.78%, #f4f3f3 81.01%, #8a8a8a 107.69%), #fff;
+  box-shadow: 0 3px 0 0 #828282;
+  text-align: left;
+  flex-direction: column;
+  align-items: start;
+  display: inline-flex;
+
+  @media (max-width: 900px) {
+    padding: 14px 23px;
+    border-radius: 20px;
+  }
+
+  @media (max-width: 700px) {
+    padding: 16px 21px;
+  }
+}
+
+.tagTitle {
+  color: #5c5c5c;
+  font-family: var(--font-buyan);
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%; /* 46.08px */
+  text-transform: uppercase;
+
+  @media (max-width: 900px) {
+    font-size: 30px;
+  }
+}
+
+.tagText {
+  color: #313030;
+  font-family: var(--font-montserrat);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 136%; /* 21.76px */
+
+  @media (max-width: 900px) {
+    font-size: 14px;
+  }
+}
+
+.subscribe {
+  display: flex;
+  gap: 31px;
+  align-items: center;
+  margin-top: 4px;
+
+  @media (max-width: 900px) {
+    margin-top: 10px;
+    gap: 16px;
+  }
+
+  @media (max-width: 700px) {
+    margin-top: 5px;
+    gap: 14px;
+  }
+}
+
+.subscribeLink {
+  color: var(--color-white);
+  font-family: var(--font-montserrat);
+  font-size: 21px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 128%; /* 26.88px */
+  text-transform: uppercase;
+  padding: 39px 0px 38px 0px;
+
+  background:
+    radial-gradient(66.72% 60.9% at -11.08% 121.96%, #00a1fc 0%, rgba(45, 179, 255, 0) 100%),
+    radial-gradient(628.01% 169.82% at 142.09% 167.29%, #2db3ff 0%, rgba(45, 179, 255, 0) 100%),
+    linear-gradient(87deg, #39b8ff -6.65%, #94d8ff 57.25%, #39b8ff 115.4%),
+    radial-gradient(55.13% 55.13% at 50% 2.23%, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%),
+    linear-gradient(264deg, #ffe9c8 -4.53%, #ffd9ad 18.44%, #ffddb5 51.46%, #ffddb5 76.6%, #ffcc8f 111.92%);
+  box-shadow: 0 8.8px 0 #20719e;
+
+  &:hover {
+    box-shadow: 0 0px 0 #20719e;
+  }
+
+  @media (max-width: 900px) {
+    font-size: 16px;
+    padding: 33px 0px 31px 0px;
+    box-shadow: 0 6px 0 #20719e;
+  }
+
+  @media (max-width: 700px) {
+    font-size: 14px;
+    padding: 23px 0px 21px 0px;
+    box-shadow: 0 3.8px 0 #20719e;
+  }
+}
+
+.subscriptionText {
+  color: var(--color-white);
+  font-family: var(--font-buyan);
+  font-size: 33px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 128%; /* 42.24px */
+  text-transform: uppercase;
+  max-width: 168px;
+
+  @media (max-width: 900px) {
+    font-size: 25px;
+  }
+
+  @media (max-width: 700px) {
+    max-width: 129px;
+  }
+}
