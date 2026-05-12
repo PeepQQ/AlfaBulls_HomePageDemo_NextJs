@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
   output: 'export',
   basePath: BASE_PATH,
   assetPrefix: BASE_PATH,
+  // Статический экспорт: API `/_next/image` на хостинге нет (GitHub Pages).
+  images: {
+    unoptimized: true,
+  },
   turbopack: {
     root: demoRoot,
   },
