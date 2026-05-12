@@ -1,13 +1,9 @@
-# Публикует статический сайт из папки `out/` на GitHub Pages.
-# Перед первым деплоем: репозиторий → Settings → Pages → Source: GitHub Actions.
-
 name: Deploy GitHub Pages
 
 on:
   push:
     branches:
       - main
-      - master
   workflow_dispatch:
 
 permissions:
